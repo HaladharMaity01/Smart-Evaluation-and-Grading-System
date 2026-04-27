@@ -1,5 +1,7 @@
 # 🎓 Smart Evaluation & Grading System
 
+> **Author:** [Haladhar Maity](https://github.com/HaladharMaity01) · [haladharmaity3@gmail.com](mailto:haladharmaity3@gmail.com)
+
 A full-stack web application that lets university faculty **manage students, create assignments, run evaluations with rubrics, and view grading analytics** — all from a browser with no external cloud service required (runs 100 % locally).
 
 ---
@@ -87,8 +89,8 @@ smart-eval-redesigned/
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/smart-eval-redesigned.git
-cd smart-eval-redesigned
+git clone https://github.com/HaladharMaity01/Smart-Evaluation-and-Grading-System.git
+cd Smart-Evaluation-and-Grading-System
 ```
 
 ### Step 2 — Install dependencies
